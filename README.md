@@ -10,6 +10,7 @@ You can click the Preview link to take a look at your changes.
 
 ## 📕 Certifications
 - AZ 900: Azure Fundamentals
+- Pursuing CompTIA Security+
 
 ## 👨‍💻 TryHackMe Account
 ****
