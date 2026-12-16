@@ -6,7 +6,7 @@ benimbriaco1/benimbriaco1 is a ✨ special ✨ repository because its `README.md
 You can click the Preview link to take a look at your changes.
 --->
 ## 👾 Personal Projects
-[Wazuh Homelab SIEM](https://github.com/benimbriaco1/Wazuh-Homelab)
+[Detection Engineering Homelab](https://github.com/benimbriaco1/Wazuh-Homelab)
 
 ## 📕 Certifications
 - AZ 900: Azure Fundamentals
